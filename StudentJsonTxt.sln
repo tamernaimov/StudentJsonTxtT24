@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentJsonTxt", "StudentJsonTxt.csproj", "{B37F69F6-E4B3-45D3-A162-B5C9FBF16B2C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B37F69F6-E4B3-45D3-A162-B5C9FBF16B2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B37F69F6-E4B3-45D3-A162-B5C9FBF16B2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B37F69F6-E4B3-45D3-A162-B5C9FBF16B2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B37F69F6-E4B3-45D3-A162-B5C9FBF16B2C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAC2DAE6-CF9B-4B42-856C-1121BAA0EDE1}
+	EndGlobalSection
+EndGlobal
